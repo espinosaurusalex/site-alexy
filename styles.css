@@ -1,0 +1,144 @@
+.Feliz-Aniversario{ 
+
+  
+}
+
+
+
+body{
+   background-color: #3e0003;
+   background-image: url(https://media.discordapp.net/attachments/1077724436997881917/1413307916244746240/618obhaVa4L.png?ex=68bb7511&is=68ba2391&hm=3341ff4444d50c73e67bc71224851f02d0dd1f2e5d18b33efba638d2d8a52071&=&format=webp&quality=lossless&width=749&height=656);
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+
+}
+
+
+.menu-gotico{
+    
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    margin: 40px;
+    backdrop-filter: blur(6px); 
+    background-color: rgba(0, 0, 0, 0.5); 
+    border-radius: 16px;
+    border: 1px solid rgba(255, 215, 0, 0.3); 
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.1);
+  
+}
+
+.amor{
+  flex: 1;
+    text-align: center;
+    font-family: 'Cinzel', serif; /* ou outra fonte gótica */
+    font-size: 11px;
+    color: #eae2c8; /* tom claro, quase dourado */
+    padding: 10px;
+ 
+}
+li{
+     font-size: 20px;
+
+}
+
+.amor li{
+   flex: 1;
+   text-align: center;
+}
+
+
+.memento-mori{
+   
+
+}
+
+.amor-fati{
+   text-align: left;
+}
+
+
+.sic-barvis-magna{
+   text-align: right;
+}
+
+
+.container{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+
+.pergaminho-container {
+  position: relative;
+  width: 750px; /* largura da imagem */
+  margin: auto;
+}
+
+.pergaminho {
+  width: 100%;
+  height: auto;
+  display: block;
+  align-items: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.Feliz-Aniversario {
+ 
+ position: absolute;
+    position: absolute;
+  top: 115%;  /* Move o texto mais para baixo */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 530px;
+  color: white;
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+  text-shadow: 1px 1px 2px black;
+  padding: 10px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  max-height: 330px;
+   opacity: 0;
+  animation: fadeIn 15s forwards;
+}
+ 
+
+
+  .bordas {
+
+    background-color: #2b0a3d; 
+    color: white;
+    padding: 20px;
+    margin: 40px auto;
+    width: fit-content;
+    text-align: center;
+    font-family: serif;
+    font-size: 18px;
+
+
+    border: 5px solid transparent;
+    border-image: linear-gradient(45deg, #d4af37, #8b0000); 
+    border-image-slice: 1;
+
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    
+    border-radius: 12px; 
+   
+  }
+
+
+  
+
